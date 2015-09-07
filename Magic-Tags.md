@@ -6,8 +6,10 @@ Use paths tags (like /folder/subfolder if you want to create a notebook like in 
 
 Share to user by add a tag @username(readonly) or @username:w(read and modify)
 
-Share to a group by creating a group in bitnote settings panel, then add a tag @yourusername/groupname
+Share to a group by creating a group in bitnote settings panel, then add a tag @yourusername#groupname
 
 Add /blog for blog with disqus, /blog-nc for blog without disqus.
 
 Add /memo for public memo searchable in google.com widget by other users, this note must be under 320 characters.
+
+Add /encrypt for client side AES encrypted notes.
